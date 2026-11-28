@@ -170,6 +170,7 @@
  | Java 下载主页 | · [GitHub](https://github.com/zkitefly/PCL2-java_download_page/issues/new) | 暂无 | @zkitefly
  | Vocaloid WikiPage | · [GitHub](https://github.com/LTY-Followers/VocaloidWikiPageForPCL2/issues/new) | 暂无 | @wuliaodexiaoluo & @ shimoranla
  | OpenMCIM 仪表盘 | · [GitHub](https://github.com/Meloong-Git/PCL/discussions/4906) | `https://files.mcimirror.top/PCL` | @SALTWOOD
+ | Modrinth 每日精选 | · [GitHub](https://github.com/huvubb/PCL2-Modrinth-Daily/issues/new) | `https://raw.githubusercontent.com/huvubb/PCL2-Modrinth-Daily/main/Custom.xaml` | @huvubb
 --> 
 
 ### PCL 衍生版本
